@@ -22,4 +22,6 @@ Nintendo Switch offers everything needed out of the box without any extra purcha
 
 The reason why I think Nintendo Switch is definitely worth purchasing has several factors: its ability to be played both.
 
-Conclusion paragraph: The Nintendo Switch has been one of the best-selling consoles in recent years. One reason for its popularity may be because it offers something different than other gaming systems like Xbox and PlayStation, or even mobile games. It's a console you can play on your TV at home, but also take with you if you’re going to visit friends and family members who don't have a big screen available to them. This versatility makes this product more appealing than ever before!
+### Conclusion
+
+The Nintendo Switch has been one of the best-selling consoles in recent years. One reason for its popularity may be because it offers something different than other gaming systems like Xbox and PlayStation, or even mobile games. It's a console you can play on your TV at home, but also take with you if you’re going to visit friends and family members who don't have a big screen available to them. This versatility makes this product more appealing than ever before!
